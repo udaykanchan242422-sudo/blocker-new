@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Counter</string>
+    <string name="accessibility_service_label">Reels &amp; Shorts Counter</string>
+    <string name="accessibility_service_description">Instagram Reels aur YouTube Shorts count karta hai aur timer khatam hone par unhe block karta hai.</string>
+</resources>
